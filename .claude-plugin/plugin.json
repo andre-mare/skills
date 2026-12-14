@@ -1,12 +1,12 @@
 {
-  "name": "javanibble-skills",
+  "name": "skills",
   "version": "1.0.0",
   "description": "Agent skills for information gathering, communication, and software architecture.",
   "author": {
     "name": "Andre Mare",
     "url": "https://www.javanibble.com"
   },
-  "homepage": "https://www.javanibble.com/s/skills-newsletter",
+  "homepage": "https://www.javanibble.com/skills-guide",
   "repository": "https://github.com/javanibble/skills",
   "license": "MIT",
   "keywords": [
