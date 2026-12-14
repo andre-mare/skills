@@ -1,7 +1,7 @@
 {
-  "name": "information-gathering",
-  "version": "1.0.1",
-  "description": "Agent skills for information gathering, communication, and software architecture.",
+  "name": "information",
+  "version": "2.0.0",
+  "description": "Skills for gathering information through conversation, starting with an interview skill for discovery, requirements elicitation, decision exploration, and assessments.",
   "author": {
     "name": "Andre Mare",
     "url": "https://www.javanibble.com"
@@ -10,11 +10,14 @@
   "repository": "https://github.com/javanibble/skills",
   "license": "MIT",
   "keywords": [
-    "architecture",
-    "engineering",
-    "skills"
+    "information-gathering",
+    "interview",
+    "discovery",
+    "requirements",
+    "assessment",
+    "architecture"
   ],
   "skills": [
-    "./skills/information-gathering/interviewing"
+    "./skills/information/interview"
   ]
 }

@@ -34,11 +34,8 @@
 ## 8. Decisions
 -
 
-## 9. Assumptions
--
+## 9. Open questions
+[Unknowns, assumptions, and conflicts from the findings table that still need resolving, with who can resolve each.]
 
-## 10. Unknowns and open questions
--
-
-## 11. Recommended next step
+## 10. Recommended next step
 [Identify the next activity or specialist skill. Do not imply it has run unless it has.]
