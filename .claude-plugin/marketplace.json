@@ -1,0 +1,21 @@
+{
+  "name": "Java Nibble",
+  "owner": {
+    "name": "Andre Mare",
+    "url": "https://www.javanibble.com"
+  },
+  "description": "",
+  "plugins": [
+    {
+      "name": "javanibble-skills",
+      "source": "./",
+      "description": "",
+      "category": "architecture",
+      "keywords": [
+        "architecture",
+        "engineering",
+        "skills"
+      ]
+    }
+  ]
+}

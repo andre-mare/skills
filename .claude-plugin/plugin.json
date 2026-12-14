@@ -1,0 +1,20 @@
+{
+  "name": "javanibble-skills",
+  "version": "1.0.0",
+  "description": "",
+  "author": {
+    "name": "Andre Mare",
+    "url": "https://www.javanibble.com"
+  },
+  "homepage": "https://www.javanibble.com/s/skills-newsletter",
+  "repository": "https://github.com/javanibble/skills",
+  "license": "MIT",
+  "keywords": [
+        "architecture",
+        "engineering",
+        "skills"
+  ],
+  "skills": [
+    "./skills/engineering/ask-matt"
+  ]
+}
