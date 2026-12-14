@@ -6,7 +6,7 @@ Skills are grouped by category under `skills/`, for example `skills/information-
 
 ## Install in Claude Code
 
-This repository is a Claude Code plugin marketplace called `javanibble`. It contains one plugin, `javanibble-skills`, which includes every skill in the catalogue below.
+This repository is a Claude Code plugin marketplace called `javanibble`. Each skill category is a separate plugin. The `information-gathering` plugin is currently available and contains the interviewing skill.
 
 Run these commands inside Claude Code.
 
@@ -21,7 +21,7 @@ This registers the marketplace so Claude Code can see its plugins. It doesn't in
 ### Install the plugin
 
 ```
-/plugin install javanibble-skills@javanibble
+/plugin install information-gathering@javanibble
 ```
 
 You can also run `/plugin` on its own and pick the plugin from the menu. Restart Claude Code after installing so the skills load.
@@ -33,7 +33,7 @@ You don't need to call a skill by name. Claude reads each skill's description an
 To start a skill directly, type its name with the plugin prefix:
 
 ```
-/javanibble-skills:interviewing
+/information-gathering:interviewing
 ```
 
 ### Update
@@ -51,7 +51,7 @@ To update automatically, run `/plugin`, open the **Marketplaces** tab, select `j
 Uninstall the plugin:
 
 ```
-/plugin uninstall javanibble-skills@javanibble
+/plugin uninstall information-gathering@javanibble
 ```
 
 To also remove the marketplace:
@@ -103,7 +103,7 @@ You don't need to call a skill by name. The agent reads each skill's description
 - "Run a discovery interview about our current integration platform."
 - "Help me think through whether we should move our reporting to the cloud. Ask me questions first."
 
-In Claude Code you can also start a skill directly as a slash command: `/javanibble-skills:interviewing` if you installed the plugin, or `/interviewing` if you copied the folder.
+In Claude Code you can also start a skill directly as a slash command: `/information-gathering:interviewing` if you installed the plugin, or `/interviewing` if you copied the folder.
 
 To check that a skill is installed, ask the agent which skills it has available.
 
