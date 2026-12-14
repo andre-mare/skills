@@ -1,15 +1,15 @@
 {
-  "name": "Java Nibble",
+  "name": "javanibble",
   "owner": {
     "name": "Andre Mare",
     "url": "https://www.javanibble.com"
   },
-  "description": "",
+  "description": "Agent skills by Java Nibble for information gathering, communication, and software architecture.",
   "plugins": [
     {
       "name": "javanibble-skills",
       "source": "./",
-      "description": "",
+      "description": "Agent skills for information gathering, communication, and software architecture, starting with a conversational interviewing skill for discovery, requirements elicitation, and assessments.",
       "category": "architecture",
       "keywords": [
         "architecture",
