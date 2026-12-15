@@ -6,7 +6,7 @@ Skills are grouped by category under `skills/`, for example `skills/information/
 
 ## Install in Claude Code
 
-This repository is a Claude Code plugin marketplace called `javanibble`. Each skill category is a separate plugin. The `information` plugin is currently available and contains the interview skill.
+This repository is a Claude Code plugin marketplace called `javanibble`. Each skill category is a separate plugin. The `information` plugin is currently available and contains the interview and java-learning-examples skills.
 
 Run these commands inside Claude Code.
 
@@ -128,6 +128,19 @@ Contents:
 - `assets/`: structured findings template.
 
 Not for job interview preparation.
+
+### Software engineering
+
+#### [java-learning-examples](software-engineering/java-learning-examples/)
+Generates a runnable Java multi-module Maven project that teaches a technology by example, in the Java Nibble style. Each module is a Maven module, each section a test package, and each concept a test you can run, read, and change.
+
+Start it with the technology to cover:
+
+```
+/information:java-learning-examples Mockito
+```
+
+Optional arguments: `[version] [modules=N] [domain=...] [plan-only]`.
 
 ### Communication
 No skills yet.

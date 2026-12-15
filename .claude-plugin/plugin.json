@@ -1,7 +1,7 @@
 {
   "name": "information",
-  "version": "2.0.0",
-  "description": "Skills for gathering information through conversation, starting with an interview skill for discovery, requirements elicitation, decision exploration, and assessments.",
+  "version": "2.1.0",
+  "description": "Skills by Java Nibble: an interview skill for discovery, requirements elicitation, decision exploration, and assessments, and a generator for Java multi-module Maven learning-example projects.",
   "author": {
     "name": "Andre Mare",
     "url": "https://www.javanibble.com"
@@ -15,9 +15,13 @@
     "discovery",
     "requirements",
     "assessment",
-    "architecture"
+    "architecture",
+    "java",
+    "maven",
+    "learning-examples"
   ],
   "skills": [
-    "./skills/information/interview"
+    "./skills/information/interview",
+    "./software-engineering/java-learning-examples"
   ]
 }

@@ -6,13 +6,13 @@
   },
   "description": "Agent skills by Java Nibble for information gathering, communication, and software architecture.",
   "metadata": {
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "information",
       "source": "./",
-      "description": "Skills for gathering information through conversation, starting with an interview skill for discovery, requirements elicitation, decision exploration, and assessments.",
+      "description": "Skills by Java Nibble: an interview skill for discovery, requirements elicitation, decision exploration, and assessments, and a generator for Java multi-module Maven learning-example projects.",
       "category": "architecture",
       "keywords": [
         "information-gathering",
@@ -20,7 +20,10 @@
         "discovery",
         "requirements",
         "assessment",
-        "architecture"
+        "architecture",
+        "java",
+        "maven",
+        "learning-examples"
       ]
     }
   ]
